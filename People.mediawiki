@@ -2,7 +2,7 @@
 
 == Dijkstra (Edsger)==
 
-=== Know for ===
+=== Famous for ===
 GOTO statement is harmful
 
 === Quote ===
@@ -11,7 +11,7 @@ A confusion of even longer standing came from the fact that the unprepared inclu
 
 == Hoare (Tony)==
 
-=== Know for ===
+=== Famous for ===
 
 
 === Quote ===
@@ -22,7 +22,7 @@ I call it my billion-dollar mistake. It was the invention of the null reference 
 
 == Brooks (Frederic)==
 
-=== Know for ===
+=== Famous for ===
 The man-month myth
 
 === Quote ===
@@ -32,7 +32,7 @@ Therefore the most important function that software builders do for their client
 
 == Kent Beck==
 
-=== Know for ===
+=== Famous for ===
 TDD by example
 
 === Quote ===
@@ -41,7 +41,7 @@ Extreme programming is an emotional experience
 == Robert C. Martin - Uncle Bob ==
 [https://blog.cleancoder.com/atom.xml RSS]
 
-=== Know for ===
+=== Famous for ===
 Clean Code, Clean Coder 
 === Quotes ===
 You should name a variable using the same care with which you name a first-born child.
@@ -56,7 +56,7 @@ Here is a minimal list of the things that every software professional should be 
 == Martin Fowler ==
 [https://martinfowler.com/feed.atom RSS]
 
-=== Know for ===
+=== Famous for ===
 Refactoring, Enterprise integration pattern
 
 === Quotes ===
@@ -64,7 +64,7 @@ Any fool can write code that a computer can understand. Good programmers write c
 
 == Feathers (Michael) ==
 
-=== Know for ===
+=== Famous for ===
 Deal with legacy code
 
 === Quotes ===
