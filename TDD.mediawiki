@@ -7,7 +7,7 @@ __TOC__
 [https://medium.com/meatball-io/kent-beck-captured-from-hack-summit-2016-1cba4ff1d84 Kent Beck at hack.summit() 2016]
 
 = Live coding =
-
-[https://vimeo.com/107896742 With Kent Beck]
-[https://vimeo.com/album/205252 What's that ?]
-[https://www.youtube.com/watch?v=zcQOjYXe8vM Outside-in (GOOS, BDD + TDD]
+Overview:
+* [https://vimeo.com/107896742 With Kent Beck]
+* [https://vimeo.com/album/205252 What's that ?]
+* [https://www.youtube.com/watch?v=zcQOjYXe8vM Outside-in (GOOS, BDD + TDD]
