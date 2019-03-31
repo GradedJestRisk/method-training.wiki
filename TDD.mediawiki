@@ -1,17 +1,8 @@
 __TOC__
 
-=General=
-[https://hakanforss.wordpress.com/2014/03/10/are-you-too-busy-to-improve/ Too busy to improve ?]
-
-=Agile=
-[http://agilemanifesto.org/ Manifesto]
-[https://ronjeffries.com/articles/018-01ff/abandon-1/ Ron Jeffries - Abandon Agile]
-
-= TDD =
-
-== Blog post ==
+= Blog post =
 [https://www.facebook.com/notes/kent-beck/mastering-programming/1184427814923414/ Kent Beck - Mastering Programming]
-== Interviews==
+= Interviews=
 [https://medium.com/meatball-io/kent-beck-captured-from-hack-summit-2016-1cba4ff1d84 Kent Beck at hack.summit() 2016]
 
 = DDD =
