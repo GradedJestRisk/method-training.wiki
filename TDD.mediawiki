@@ -6,6 +6,11 @@ __TOC__
 = Interviews=
 [https://medium.com/meatball-io/kent-beck-captured-from-hack-summit-2016-1cba4ff1d84 Kent Beck at hack.summit() 2016]
 
+=Talk=
+Overview:
+* [https://www.youtube.com/watch?v=Zf9O1FvPw1s]
+
+
 = Live coding =
 Overview:
 * [https://vimeo.com/107896742 With Kent Beck]
