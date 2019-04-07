@@ -1,2 +1,65 @@
-[http://agilemanifesto.org/ Manifesto]
+= Manifesto =
+[https://agilemanifesto.org/ Manifesto]
+
+Should know them:
+* Kent Beck
+* Alistair Cockburn
+* Martin Fowler
+* Andrew Hunt
+* Dave Thomas
+* Ward Cunningham
+* Ron Jeffries
+* Robert C. Martin
+* Ken Schwaber
+
+Who are they ?
+* Steve Mellor
+* Jeff Sutherland
+* James Grenning
+* Jim Highsmith
+* Mike Beedle
+* Arie van Bennekum
+* Jon Kern
+* Brian Marick
+
+{|
+|+ We value
+! This !! Over that 
+|-
+| Individuals and interactions || processes and tools 
+|-
+| Working software || comprehensive documentation 
+|-
+| Customer collaboration || contract negotiation 
+|-
+| Responding to change || following a plan 
+|}
+
+= Values = 
+
+Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
+
+Welcome changing requirements, even late in development. Agile processes harness change for the customer's competitive advantage.
+
+Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
+
+Business people and developers must work together daily throughout the project.
+
+Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+
+The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.
+
+Working software is the primary measure of progress.
+
+Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
+
+Continuous attention to technical excellence and good design enhances agility.
+
+Simplicity --the art of maximizing the amount of work not done-- is essential.
+
+The best architectures, requirements, and designs emerge from self-organizing teams.
+
+At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly. 
+
+= Dark side ? = 
 [https://ronjeffries.com/articles/018-01ff/abandon-1/ Ron Jeffries - Abandon Agile]
