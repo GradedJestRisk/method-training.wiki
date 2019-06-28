@@ -1,5 +1,13 @@
 = Early hackers=
 
+
+== Alan Perlis ==
+
+=== Famous for ===
+
+=== Quotes ===
+[http://www.cs.yale.edu/homes/perlis-alan/quotes.html Epigrams on Programming]
+
 == Dijkstra (Edsger)==
 
 === Famous for ===
@@ -43,6 +51,7 @@ Extreme programming is an emotional experience
 
 === Famous for ===
 Clean Code, Clean Coder 
+
 === Quotes ===
 You should name a variable using the same care with which you name a first-born child.
 
