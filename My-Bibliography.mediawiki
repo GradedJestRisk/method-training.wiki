@@ -1,0 +1,105 @@
+= Misc =
+Done:
+* Addiction générale, Isabelle Sorrente
+* Weapon of math destruction, Cathy O'Neil
+* Structure of scientific revolutions, Thomas Kuhn
+
+To do:
+* The special theory of relativity, David Bohm
+* Bullshit jobs, David Graeber
+
+= Social sciences =
+
+Done:
+* L'acteur et le système, Michel Crozier
+* Lost in management, François Dupuy
+* La Fatigue des élites, François Dupuy
+* Anthropologie du discours managérial, Anne Booth
+* Acceleration, Hartmut Rosa
+* Les décisions absurdes, Christian Morel
+
+To do:
+* Travail et subjectivité, Daniel Mercure / Marie-Pierre Bourdages-Sylvain
+
+= Design =
+Done:
+* The timeless way of building, Christopher Alexander
+* A pattern language, Christopher Alexander
+* Head First design patterns, Elisabeth Freeman
+* DDD (Blue book), Eric Evans
+* Pattern of enterprise application architecture, Martin Fowler 
+
+To do:
+* Notes on the synthesis of form, Christopher Alexander
+* The design of everyday things, Dan Norman
+
+= Craftmanship =
+Done:
+* TDD by example, Kent Beck
+* XP explained, Kent Beck
+* The clean coder, Robert Martin
+* Clean code, Robert Martin
+* Refactoring, Martin Fowler
+* Dealing effectively with legacy code, Michael Feathers
+* The Software Craftmanship, Sandro Marcuso
+* Growing Object-Oriented Software, Guided by Tests, Freeman / Pryce
+* xUnit test patterns, Gerard Meszaros
+
+= Manufacturing =
+Done:
+* Principles of scientific management, Frederick Taylor
+* Toyota Production System, Taiichi Ohno
+* The Goal, Elihayu Goldratt 
+* The machine that changed the world, James Womack
+* The Phoenix project, Kim / Behr
+* The DevOps handbook, Kim / Humble 
+* Lean Software Development: An Agile Toolkit, Mary & Tom Poppendieck 
+
+In progress:
+* Out of the crisis, Edward Deming
+
+To do:
+* Today and tomorrow, Henry Ford
+* Rolling rocks downhill, Clarke Ching
+* Accelerate, Forsgreen / Humble
+* Toyota Kata, Mike Rother
+
+= Management =
+Done:
+* Psychology of computer programing, Gerald Weinberg
+* Peopleware, Lister / DeMarco
+* The fifth discipline, Peter Senge
+
+In progress
+* Daring greatly, Brené Brown
+* Radical candor, Kim Scott
+
+To do:
+
+= Technology = 
+Done:
+* Learning Perl, Randal Schwartz
+* Object Oriented Software Construction, Bertrand Meyer 
+* Head First JavaScript, Elisabeth Freeman
+* JavaScript, the good parts, Douglas Crockford
+* Spring in Action, Craig Walls
+
+In progress:
+* Head First Java, Elisabeth Freeman
+
+To do:
+* The C programming language
+* Effective Java, Joshua Bloch
+* How JavaScript works, Douglas Crockford
+
+= Fundamentals =
+Done:
+* Code, Charles Petzold
+* The cathedral & the bazaar, Eric Raymond
+
+In progress:
+* Lion's commentary on Unix, John Lions
+
+To do:
+* Dijkstra, A discipline of programming
+* The elements of computing systems, Nisan / Shocker
