@@ -8,6 +8,12 @@ To do:
 * The special theory of relativity, David Bohm
 * Bullshit jobs, David Graeber
 
+To buy:
+* Constantine on Peopleware, Larry Constantine
+* The Secrets of Consulting, Gerald Weinberg
+* An Introduction to General Systems Thinking, G. Weinberg / V. Satir
+
+
 = Social sciences =
 
 Done:
@@ -21,6 +27,14 @@ Done:
 To do:
 * Travail et subjectivité, Daniel Mercure / Marie-Pierre Bourdages-Sylvain
 
+
+= Education =
+To do:
+* La reproduction, Pierre Bourdieu
+
+To buy:
+* Pedagogy of the Oppressed, Paolo Freire
+
 = Design =
 Done:
 * The timeless way of building, Christopher Alexander
@@ -32,6 +46,12 @@ Done:
 To do:
 * Notes on the synthesis of form, Christopher Alexander
 * The design of everyday things, Dan Norman
+
+To buy:
+* Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design, L. Constantine / Yourdon (1979)
+* Classics in software engineering, Edward Yourdon (1978)
+* The Art of Software Testing, Glenford Myers (1979)
+* Reliable software through composite design, Glenford Myers (1975)
 
 = Craftmanship =
 Done:
@@ -74,20 +94,21 @@ Done:
 * Psychology of computer programing, Gerald Weinberg
 * Peopleware, Lister / DeMarco
 * The fifth discipline, Peter Senge
-
-In progress
 * Daring greatly, Brené Brown
 * Radical candor, Kim Scott
 
+In progress
+
 To do:
 
-= Technology = 
+= Language = 
 Done:
 * Learning Perl, Randal Schwartz
 * Object Oriented Software Construction, Bertrand Meyer 
 * Head First JavaScript, Elisabeth Freeman
 * JavaScript, the good parts, Douglas Crockford
 * Spring in Action, Craig Walls
+* How JavaScript works, Douglas Crockford
 
 In progress:
 * Head First Java, Elisabeth Freeman
@@ -95,7 +116,6 @@ In progress:
 To do:
 * The C programming language
 * Effective Java, Joshua Bloch
-* How JavaScript works, Douglas Crockford
 
 = Fundamentals =
 Done:
@@ -108,3 +128,4 @@ In progress:
 To do:
 * Dijkstra, A discipline of programming
 * The elements of computing systems, Nisan / Shocker
+* 
