@@ -7,6 +7,7 @@
 == Lean ==
 List:
 * [https://www.kitchensoap.com/2014/11/14/the-infinite-hows-or-the-dangers-of-the-five-whys/ Retrospective]
+* [https://planet-lean.com/womack-taylorism-fordism/ Womack on Taylor/Ford]
 
 = Philosophy =
 Discpline:
