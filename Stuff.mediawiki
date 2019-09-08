@@ -1,0 +1,19 @@
+= Engineering =
+
+== XP ==
+
+== Agile ==
+
+== Lean ==
+List:
+* [https://www.kitchensoap.com/2014/11/14/the-infinite-hows-or-the-dangers-of-the-five-whys/ Retrospective]
+
+= Philosophy =
+Discpline:
+* [https://vimeo.com/275530213 Panoptiucon - Romeu Moura]
+
+= IT =
+
+== Test ==
+List:
+*[https://visible-quality.blogspot.com/ @mareetp]
