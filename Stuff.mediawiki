@@ -1,5 +1,8 @@
 = Engineering =
 
+== Systems thinking ==
+List:
+* [http://systems-thinking.org/theWay/theWay.htm Gene Bellinger ]
 == XP ==
 
 == Agile ==
@@ -14,6 +17,15 @@ Discpline:
 * [https://vimeo.com/275530213 Panoptiucon - Romeu Moura]
 
 = IT =
+== Language ==
+
+
+=== Paradigm ===
+==== FP ====
+[https://mostly-adequate.gitbooks.io/mostly-adequate-guide/ Pr Frisby]
+
+== Languages ==
+=== Java ===
 
 == Test ==
 List:
