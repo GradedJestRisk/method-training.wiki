@@ -1,5 +1,6 @@
-Preface of "Out of the crisis" (1980) by [ https://en.wikipedia.org/wiki/W._Edwards_Deming Edward Deming]
+"Out of the crisis" (1980) by [ https://en.wikipedia.org/wiki/W._Edwards_Deming Edward Deming]
 
+= Preface =
 The aim of this book is the transformation of the style of American management. Transformation of American style of management is not a job of reconstruction, nor is it revision. It requires a whole new structure, from foundation upward. Mutation might be the word, except that mutation implied unordered spontaneity. Transformation must take place with directed effort. The aim of this book is to supply the direction. Need for transformation of governmental relations with industry is also necessary, as will be obvious.
 
 Failure of management to plan for the future and to foresee problems has brought about waste of manpower, of materials, and of machine-time, all of which raise the manufacturer's cost and price and the purchaser must pay. The consumer is not always willing to subsidize this waste. The inevitable result is loss of market. Loss of market begets unemployment. Performance of management should measured by potential to stay in business, to protect investment, to ensure future dividends and jobs through improvement of product and service for the future, not by the quarterly dividend.
@@ -35,3 +36,52 @@ When we size up the job ahead, it is obvious that a long thorny road lies ahead-
 Dependence on protection by tariffs and laws to "buy American" only encourages incompetence.
 
 It would be incorrect to leave the reader with the impression that no action is taking place. The fact is that management throughout a number of companies are at work on the 14 points and on the diseases that afflict American industry. Substantial results are already recorded. Some schools of business are offering courses in the transformation of the American style of management, based on notes for seminars conducted during the past few years.
+
+= Fifth discipline =
+[https://en.wikipedia.org/wiki/The_Fifth_Discipline Peter Senghe]
+
+== Introduction to revised edition ==
+(..)
+A few weeks later, to my surprise, a letter arrived at my home. When I opened it, I found a short paragraph written by Dr. Deming. Reading the first sentence, I stopped to catch my breath. Somehow he has said in a sentence what I had struggled to put into four hundred pages. It is amazing, I thought, how clear and direct you can be when you reach the end of your years (Deming was then almost 90). As I took in the totality of what he had written, I slowly started to realize he had unveiled a deeper layer of connections, and a bigger task, than I had  previously understood:
+
+"Our prevailing system of management has destroyed our people. People are born with intrinsic motivation, self-respect, dignity, curiosity to learn, joy in learning. The forces of destruction begin with toddlers - a prize for the best Halloween costume, grades in school, gold stars - and on up trough the university. On the job, people, teams, and divisions are ranked, reward for the top, punishment for the bottom. Management by Objectives, quotas, incentive pay, business plans, put together separately, division by division, cause further loss, unknown and unknowable."
+
+As I subsequently learned, Deming has almost completely stopped using the terminology of "Total Quality Management" "TQM" or "TQ" because he believed it had become a superficial label for tools and techniques. The real work, which he simply called "transformation of the prevailing system of management", lay beyond the aims of managers seeking only short-term performance improvements. This transformation, he believed, required "profound knowledge" largely untapped in contemporary institutions. Only one element of this profound knowledge, "theory of variation" (statistical theory and method) was associated with the common understanding of TQM. The other three elements, to my amazement, mapped almost directly onto the five disciplines: "understanding a system", "theory of knowledge" (the importance of mental models) and "psychology", especially "intrinsic motivation" (the importance of personal vision and genuine aspiration).
+(..)
+After Dr. Deming passed away in 1993, I spent many years thinking and talking with colleagues about what constituted this prevailing system of management as Deming understood it, eventually settling on eight basic elements.
+
+Management by measurement:
+* focusing on short-term metrics
+* devaluing intangibles
+
+Compliance-based cultures:
+* getting ahead by pleasing the boss
+* management by fear
+
+Managing outcomes:
+* management set targets
+* people are held accountable for meeting management targets (regardless of whether they are possible within existing system and processes)
+
+"Right answers" vs. "wrong answers":
+* technical problem solving is emphasized
+* diverging (systemic) problem are discounted
+
+Uniformity:
+* diversity is a problem to be solved
+* conflict is suppressed in favour of superficial agreement
+
+Predictability and controllability:
+* to manage is to control
+* the "holy trinity of management" is planning, organizing, controlling
+
+Excessive competitiveness and distrust:
+* competition between people is essential to achieve desired performance
+* without competition among people there is no innovation
+
+Loss of the whole:
+* fragmentation
+* local innovation do not spread
+(..)
+
+
+
