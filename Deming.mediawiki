@@ -1,6 +1,9 @@
+= Out of the crisis =
 "Out of the crisis" (1980) by [ https://en.wikipedia.org/wiki/W._Edwards_Deming Edward Deming]
 
-= Preface =
+== Preface ==
+
+=== original ===
 The aim of this book is the transformation of the style of American management. Transformation of American style of management is not a job of reconstruction, nor is it revision. It requires a whole new structure, from foundation upward. Mutation might be the word, except that mutation implied unordered spontaneity. Transformation must take place with directed effort. The aim of this book is to supply the direction. Need for transformation of governmental relations with industry is also necessary, as will be obvious.
 
 Failure of management to plan for the future and to foresee problems has brought about waste of manpower, of materials, and of machine-time, all of which raise the manufacturer's cost and price and the purchaser must pay. The consumer is not always willing to subsidize this waste. The inevitable result is loss of market. Loss of market begets unemployment. Performance of management should measured by potential to stay in business, to protect investment, to ensure future dividends and jobs through improvement of product and service for the future, not by the quarterly dividend.
@@ -36,6 +39,26 @@ When we size up the job ahead, it is obvious that a long thorny road lies ahead-
 Dependence on protection by tariffs and laws to "buy American" only encourages incompetence.
 
 It would be incorrect to leave the reader with the impression that no action is taking place. The fact is that management throughout a number of companies are at work on the 14 points and on the diseases that afflict American industry. Substantial results are already recorded. Some schools of business are offering courses in the transformation of the American style of management, based on notes for seminars conducted during the past few years.
+
+=== selection ===
+
+Failure of management to plan for the future and to foresee problems has brought about waste of manpower, of materials, and of machine-time, all of which raise the manufacturer's cost and price and the purchaser must pay. 
+The inevitable result is loss of market. Loss of market begets unemployment.  Performance of management should measured by potential to stay in business, to protect investment, to ensure future dividends and jobs through improvement of product and service for the future, <b> not by the quarterly dividend. </b>
+
+The basic cause of sickness in American industry and resulting unemployment is failure of top management to manage. 
+The causes usually cited for failure of a company are costs of start-up, overruns on costs, depreciation of excess in inventory, competition-anything but the actual cause, pure and simple bad management.
+
+The fact is that management can not learn by experience alone what they must do to improve quality and productivity and the competitive position of the company. Everyone doing his best is not the answer. It is first necessary that people know what to do. Long-term commitment to new learning and new philosophy is required of any management that seeks transformations. The timid and the faint-hearted, <b> and people that expect quick results, are doomed to disappointment. </b>
+
+Solving problems, big problems and little problems, will not halt the decline of the American industry, nor will expansion in use of computers, gadgets, and robotic machinery. Massive immediate expansion in the teaching of statistical methods to production workers is not the answer either, nor wholesale flashes of quality control circles (QC-circles). <b> All theses activities make their contribution, but they only prolong the life of the patient; </b> they can not halt the decline. 
+
+The job of management is inseparable from the welfare of the company. Mobility, here a while and gone, from the management of one company to the management of another, is something that American industry can no longer afford.  Management must understand design of product and of service, procurement of materials, problems of production, process control, and barriers on the job that rob the hourly worker of his birthright, the right to pride in workmanship.
+
+There are conferences almost any day in this country on the subject of productivity, mostly concerned with gadgets and measures of productivity. As William E. Conway said, <b> measurements of productivity are like accident statistics. They tell you that there is a problem, but they don't do anything about accidents. </b>
+
+Unfriendly takeover and leveraged buyout are a cancer in the American system. Fear of take-over, along with emphasis on the quarterly dividend, defeats constancy of purpose. Without constancy of purpose to stay in business by providing product and services that have a market, there will be further downturn and more unemployment.
+
+Dependence on protection by tariffs and laws to "buy American" only encourages incompetence.
 
 = Fifth discipline =
 [https://en.wikipedia.org/wiki/The_Fifth_Discipline Peter Senghe]
