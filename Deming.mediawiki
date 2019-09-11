@@ -41,6 +41,7 @@ Dependence on protection by tariffs and laws to "buy American" only encourages i
 It would be incorrect to leave the reader with the impression that no action is taking place. The fact is that management throughout a number of companies are at work on the 14 points and on the diseases that afflict American industry. Substantial results are already recorded. Some schools of business are offering courses in the transformation of the American style of management, based on notes for seminars conducted during the past few years.
 
 === selection ===
+==== EN ==== 
 
 Failure of management to plan for the future and to foresee problems has brought about waste of manpower, of materials, and of machine-time, all of which raise the manufacturer's cost and price and the purchaser must pay. 
 The inevitable result is loss of market. Loss of market begets unemployment.  Performance of management should measured by potential to stay in business, to protect investment, to ensure future dividends and jobs through improvement of product and service for the future, <b> not by the quarterly dividend. </b>
@@ -59,6 +60,25 @@ There are conferences almost any day in this country on the subject of productiv
 Unfriendly takeover and leveraged buyout are a cancer in the American system. Fear of take-over, along with emphasis on the quarterly dividend, defeats constancy of purpose. Without constancy of purpose to stay in business by providing product and services that have a market, there will be further downturn and more unemployment.
 
 Dependence on protection by tariffs and laws to "buy American" only encourages incompetence.
+
+==== FR ==== 
+
+L'échec du management à anticiper les problèmes entraîne un gaspillage de main d'oeuvre, de matières premières et de temps-machine, lesquels augmentent le coût total de production, et donc le prix que paie le consommateur. Le résultat, inévitable, est la perte de parts de marché. La perte de parts de marchés entraîne des licenciements. La performance du management devrait être mesurée par sa capacité à maintenir l'entreprise au niveau du marché, à protéger les investissements, et dans le même temps la création de dividendes et la création d'emploi dans l'avenir, et non pas seulement par la création de dividendes pour le trimestre en cours.
+
+La mauvaise santé des entreprises américaines, et le chômage qui en résulte, est dû à l'incapacité des cadres supérieurs à manager. Lorsqu'une entreprises fait faillite, les causes généralement invoquées sont les coûts de démarrage, des dépassements de coût, la dépréciation du stock de marchandises en surplus, la concurrence - n'importe quoi, sauf la cause réel: un pur et simple mauvais management.
+
+En réalité, le management ne peut pas apprendre par l'expérience seule ce qu'il doit faire pour améliorer la qualité, la productivité et la compétitivité de l'entreprise. Que chacun fasse de son mieux n'est pas la bonne réponse. Il faut d'abord que les gens sachent quoi faire. Si le management cherche à se transformer, il doit s'engager sur le long terme à acquérir de nouvelles connaissances et une nouvelle culture. Les timides et les peureux, ainsi que ceux qui espèrent des résultats rapides, n'obtiendront aucun résultat.
+
+La résolution de problèmes, de grande ou de petite envergure, n'arrêtera pas le déclin de l'industrie américaine, 
+ni l'utilisation de l'informatique ou la robotisation. Un investissement massif et immédiat dans la formation des ouvriers de production aux méthodes statistiques n'est pas non plus la bonne réponse, ni d'ailleurs l'organisation à grande échelle d’événements ponctuels d'amélioration de la qualité (cercles de qualité). Toutes ces actions apportent un contribution, mais elles ne font que prolonger la vie du patient; elles sont incapables d'arrêter son déclin.
+
+Le métier du management est inséparable du bien de l'entreprise. La mobilité des membres de la direction générale, à savoir occuper un poste aujourd'hui dans une entreprise, et partir le lendemain dans une autre, est un chose que l'industrie américaine ne peut plus s'offrir. Le management doit comprendre la conception des produits et des services, l'approvisionnement, les problèmes de production, le contrôle des processus, ainsi que l'ensemble des dispositions qui privent l'employé de son droit le plus élémentaire: celui de pouvoir être fier de son travail.
+
+Il y a tous presque tous les jours, dans ce pays, des conférences sur la productivité, qui n'évoquent la plupart du temps que des dispositifs de mesure de la productivité et autres gadgets. Comme le disait William E. Conway, les indicateurs de productivité sont comme les statistiques d'accidents de la route. Ils vous indiquent qu'il y a un problème, mais ils n'expliquent en rien les accidents. 
+
+Les rachats non désirés d'entreprises et les prises de contrôles par emprunt (LBO) sont le cancer du système américain. La peur d'être racheté, ainsi que l'attention disproportionnée aux résultats trimestriels, empêchent l'engagement à long terme. Sans engagement à long terme de rester sur le marché en fournissant des produits et des services répondant à un besoin, la baisse des ventes et la hausse du chômage continueront. 
+
+La dépendance à la protection de l'économie par l'état sous la forme de lois et de taxes douanières ne font qu'encourager l'incompétence. 
 
 = Fifth discipline =
 [https://en.wikipedia.org/wiki/The_Fifth_Discipline Peter Senghe]
