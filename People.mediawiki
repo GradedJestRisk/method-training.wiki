@@ -20,7 +20,7 @@ A confusion of even longer standing came from the fact that the unprepared inclu
 == Hoare (Tony)==
 
 === Famous for ===
-
+[ https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/ | null value ]
 
 === Quote ===
 
