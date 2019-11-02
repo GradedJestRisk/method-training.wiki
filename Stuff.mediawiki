@@ -8,10 +8,18 @@ List:
 
 == Agile ==
 
+[ https://agilemanifesto.org/ Manifesto (Snowbird) - 2001]
+
 List:
-* [ https://blog.cleancoder.com/uncle-bob/2018/08/28/CraftsmanshipMovement.html Uncle Bob on Agile]
-* [ https://martinfowler.com/articles/agile-aus-2018.html Fowler on Agile]
-* [ Arnaud Lemaire on Agile https://www.youtube.com/watch?v=pLISFJM22ro ]
+* [ https://pragdave.me/blog/2014/03/04/time-to-kill-agile.html Dave Thomas on Agile - 2014]
+* [ https://toolshed.com/2015/05/the-failure-of-agile.html Andy Hunt on Agile - 2015]
+* [ https://blog.cleancoder.com/uncle-bob/2018/08/28/CraftsmanshipMovement.html Uncle Bob on Agile - 2018]
+* [ https://ronjeffries.com/articles/017-08ff/sand/ Ron Jeffries on Agile - 2017]
+* [ https://martinfowler.com/articles/agile-aus-2018.html Fowler on Agile - 2018]
+* [ https://ronjeffries.com/articles/018-01ff/abandon-1/ Ron Jeffries on Agile - 2018]
+* [ https://www.youtube.com/watch?v=pLISFJM22ro Arnaud Lemaire on Agile - 2019 ]
+
+
 
 == Lean ==
 List:
