@@ -19,7 +19,8 @@ List:
 * [ https://ronjeffries.com/articles/018-01ff/abandon-1/ Ron Jeffries on Agile - 2018]
 * [ https://www.youtube.com/watch?v=pLISFJM22ro Arnaud Lemaire on Agile - 2019 ]
 
-
+== Accidental complexity / Entropy==
+[https://www.youtube.com/watch?v=VKe9EE4MUxk Arnaud Lemaire - 2018]
 
 == Lean ==
 List:
