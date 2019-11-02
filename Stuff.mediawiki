@@ -3,9 +3,14 @@
 == Systems thinking ==
 List:
 * [http://systems-thinking.org/theWay/theWay.htm Gene Bellinger ]
+
 == XP ==
 
 == Agile ==
+
+List:
+* [ https://blog.cleancoder.com/uncle-bob/2018/08/28/CraftsmanshipMovement.html Uncle Bob on Agile]
+* [ https://martinfowler.com/articles/agile-aus-2018.html Fowler on Agile]
 
 == Lean ==
 List:
@@ -13,18 +18,22 @@ List:
 * [https://planet-lean.com/womack-taylorism-fordism/ Womack on Taylor/Ford]
 
 = Philosophy =
-Discpline:
-* [https://vimeo.com/275530213 Panoptiucon - Romeu Moura]
+
+Discipline:
+* [https://vimeo.com/275530213 Panopticon - Romeu Moura]
 
 = IT =
+
 == Language ==
 
 
 === Paradigm ===
+
 ==== FP ====
 [https://mostly-adequate.gitbooks.io/mostly-adequate-guide/ Pr Frisby]
 
 == Languages ==
+
 === Java ===
 
 == Test ==
