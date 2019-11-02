@@ -11,6 +11,7 @@ List:
 List:
 * [ https://blog.cleancoder.com/uncle-bob/2018/08/28/CraftsmanshipMovement.html Uncle Bob on Agile]
 * [ https://martinfowler.com/articles/agile-aus-2018.html Fowler on Agile]
+* [ Arnaud Lemaire on Agile https://www.youtube.com/watch?v=pLISFJM22ro ]
 
 == Lean ==
 List:
