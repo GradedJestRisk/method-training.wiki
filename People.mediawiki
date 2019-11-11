@@ -38,7 +38,7 @@ Therefore the most important function that software builders do for their client
 
 = Clean code =
 
-== Kent Beck==
+== Kent Beck ==
 
 === Famous for ===
 TDD by example
@@ -71,10 +71,22 @@ Refactoring, Enterprise integration pattern
 === Quotes ===
 Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
 
-== Feathers (Michael) ==
+== Michael Feathers ==
 
 === Famous for ===
 Deal with legacy code
 
 === Quotes ===
 Code without tests is bad code. It doesn't matter how well written it is; it doesn't matter how pretty or object-oriented or well-encapsulated it is. With tests, we can change the behavior of our code quickly and verifiably. Without them, we really don't know if our code is getting better or worse.
+
+
+
+== Alistair Cockburn ==
+
+=== Famous for ===
+[ https://web.archive.org/web/20140329201123/http://alistair.cockburn.us/Oath+of+Non-Allegiance Oath non allegiance]
+
+=== Quotes ===
+I’m tired of people from one school of thought dissing ideas from some other school of thought. I hunger for people who don’t care where the ideas come from, just what they mean and what they produce. So I came up with this “Oath of Non-Allegiance”. 
+
+I promise not to exclude from consideration any idea based on its source, but to consider ideas across schools and heritages in order to find the ones that best suit the current situation.
