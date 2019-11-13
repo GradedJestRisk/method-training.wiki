@@ -52,6 +52,7 @@ To buy:
 * Classics in software engineering, Edward Yourdon (1978)
 * The Art of Software Testing, Glenford Myers (1979)
 * Reliable software through composite design, Glenford Myers (1975)
+* Calm Technology, Amber Case
 
 = Craftmanship =
 Done:
