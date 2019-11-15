@@ -23,17 +23,25 @@ Done:
 * Anthropologie du discours managérial, Anne Booth
 * Acceleration, Hartmut Rosa
 * Les décisions absurdes, Christian Morel
+* Sociology of Algeria, Pierre Boudieu
 
 To do:
 * Travail et subjectivité, Daniel Mercure / Marie-Pierre Bourdages-Sylvain
 
 
 = Education =
+
+Done:
+* Les héritiers, Pierre Bourdieu
+
+In progress:
+* Pedagogy of the Oppressed, Paolo Freire
+
 To do:
-* La reproduction, Pierre Bourdieu
+* Reproduction, Pierre Bourdieu
+* Distinction, Pierre Bourdieu
 
 To buy:
-* Pedagogy of the Oppressed, Paolo Freire
 
 = Design =
 Done:
@@ -69,6 +77,7 @@ Done:
 
 In progress:
 * Agile software development, Robert Martin
+* Clean architecture, Robert Martin
 
 = Manufacturing =
 Done:
@@ -97,6 +106,9 @@ Done:
 * The fifth discipline, Peter Senge
 * Daring greatly, Brené Brown
 * Radical candor, Kim Scott
+* Naked, Patrick Lencioni
+* 5 dysfunctions of a team, Patrick Lencioni
+* Tribal leadership, D. Logan & J. King
 
 In progress
 
