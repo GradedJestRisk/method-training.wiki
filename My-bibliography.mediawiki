@@ -137,8 +137,7 @@ Done:
 
 In progress:
 * Lion's commentary on Unix, John Lions
+* The elements of computing systems, Nisan / Shocker
 
 To do:
 * Dijkstra, A discipline of programming
-* The elements of computing systems, Nisan / Shocker
-* 
