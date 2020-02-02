@@ -3,16 +3,17 @@ Done:
 * Addiction générale, Isabelle Sorrente
 * Weapon of math destruction, Cathy O'Neil
 * Structure of scientific revolutions, Thomas Kuhn
+* Bullshit jobs, David Graeber
+
+In progress:
+* The Secrets of Consulting, Gerald Weinberg
 
 To do:
 * The special theory of relativity, David Bohm
-* Bullshit jobs, David Graeber
 
 To buy:
 * Constantine on Peopleware, Larry Constantine
-* The Secrets of Consulting, Gerald Weinberg
 * An Introduction to General Systems Thinking, G. Weinberg / V. Satir
-
 
 = Social sciences =
 
@@ -24,6 +25,7 @@ Done:
 * Acceleration, Hartmut Rosa
 * Les décisions absurdes, Christian Morel
 * Sociology of Algeria, Pierre Boudieu
+* Black Swan, Nicolas Taleb
 
 To do:
 * Travail et subjectivité, Daniel Mercure / Marie-Pierre Bourdages-Sylvain
@@ -46,7 +48,6 @@ To buy:
 = Design =
 Done:
 * The timeless way of building, Christopher Alexander
-* A pattern language, Christopher Alexander
 * Head First design patterns, Elisabeth Freeman
 * DDD (Blue book), Eric Evans
 * Pattern of enterprise application architecture, Martin Fowler 
@@ -54,6 +55,7 @@ Done:
 To do:
 * Notes on the synthesis of form, Christopher Alexander
 * The design of everyday things, Dan Norman
+* A pattern language, Christopher Alexander
 
 To buy:
 * Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design, L. Constantine / Yourdon (1979)
@@ -63,23 +65,25 @@ To buy:
 * Calm Technology, Amber Case
 
 = Craftmanship =
+
 Done:
 * The pragmatic programmer, Hunt / Thomas
 * TDD by example, Kent Beck
 * XP explained, Kent Beck
 * The clean coder, Robert Martin
 * Clean code, Robert Martin
-* Refactoring, Martin Fowler
-* Dealing effectively with legacy code, Michael Feathers
 * The Software Craftmanship, Sandro Marcuso
 * Growing Object-Oriented Software, Guided by Tests, Freeman / Pryce
-* xUnit test patterns, Gerard Meszaros
+* Clean architecture, Robert Martin
 
 In progress:
 * Agile software development, Robert Martin
-* Clean architecture, Robert Martin
+* Dealing effectively with legacy code, Michael Feathers
+* Refactoring, Martin Fowler
+* xUnit test patterns, Gerard Meszaros
 
 = Manufacturing =
+
 Done:
 * Principles of scientific management, Frederick Taylor
 * Toyota Production System, Taiichi Ohno
@@ -88,17 +92,19 @@ Done:
 * The Phoenix project, Kim / Behr
 * The DevOps handbook, Kim / Humble 
 * Lean Software Development: An Agile Toolkit, Mary & Tom Poppendieck 
+* Rolling rocks downhill, Clarke Ching
+* Accelerate, Forsgreen / Humble
 
 In progress:
 * Out of the crisis, Edward Deming
 
 To do:
 * Today and tomorrow, Henry Ford
-* Rolling rocks downhill, Clarke Ching
-* Accelerate, Forsgreen / Humble
 * Toyota Kata, Mike Rother
+* The new economics, Edward Deming
 
 = Management =
+
 Done:
 * The mythical man-month , Frederic Brooks
 * Psychology of computer programing, Gerald Weinberg
@@ -110,7 +116,7 @@ Done:
 * 5 dysfunctions of a team, Patrick Lencioni
 * Tribal leadership, D. Logan & J. King
 
-In progress
+In progress :
 
 To do:
 
@@ -122,15 +128,19 @@ Done:
 * JavaScript, the good parts, Douglas Crockford
 * Spring in Action, Craig Walls
 * How JavaScript works, Douglas Crockford
+* Hapi.js in action, Matt Harrison
 
 In progress:
 * Head First Java, Elisabeth Freeman
-
-To do:
+* Fullstack Vue.js, Hassan Djirdeh 
 * The C programming language
 * Effective Java, Joshua Bloch
 
+To do:
+
+
 = Fundamentals =
+
 Done:
 * Code, Charles Petzold
 * The cathedral & the bazaar, Eric Raymond
