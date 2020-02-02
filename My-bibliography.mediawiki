@@ -63,6 +63,8 @@ To buy:
 * The Art of Software Testing, Glenford Myers (1979)
 * Reliable software through composite design, Glenford Myers (1975)
 * Calm Technology, Amber Case
+* Elements of Programming Style, Kerningham
+* The Practice of Programming, Pike and  Kerningham
 
 = Craftmanship =
 
