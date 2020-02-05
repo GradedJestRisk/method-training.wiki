@@ -39,6 +39,9 @@ Discipline:
 
 === Paradigm ===
 
+==== OO ====
+List:
+[https://nofluffjuststuff.com/blog/craig_walls/2005/12/spring_2_0_vs_the_anemic_domain_model Anemic]
 ==== FP ====
 [https://mostly-adequate.gitbooks.io/mostly-adequate-guide/ Pr Frisby]
 
