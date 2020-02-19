@@ -158,3 +158,6 @@ In progress:
 
 To do:
 * Dijkstra, A discipline of programming
+
+= Staging area =
+Lessons Learned in Software Testing, Kaner & Bach
