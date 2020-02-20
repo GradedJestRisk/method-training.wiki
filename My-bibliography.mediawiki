@@ -160,4 +160,6 @@ To do:
 * Dijkstra, A discipline of programming
 
 = Staging area =
-Lessons Learned in Software Testing, Kaner & Bach
+List:
+* Lessons Learned in Software Testing, Kaner & Bach
+* The Coding Dojo Handbook, Emily Bache
