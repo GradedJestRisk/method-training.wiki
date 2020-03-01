@@ -26,9 +26,10 @@ Done:
 * Les décisions absurdes, Christian Morel
 * Sociology of Algeria, Pierre Boudieu
 * Black Swan, Nicolas Taleb
+* Thinking, Fast and Slow, Daniel Khaneman
 
 In progress:
-* Thinking, Fast and Slow, Daniel Khaneman
+* Thinking in Systems, Donella Meadows
 
 To do:
 * Travail et subjectivité, Daniel Mercure / Marie-Pierre Bourdages-Sylvain
