@@ -164,3 +164,4 @@ To do:
 List:
 * Lessons Learned in Software Testing, Kaner & Bach
 * The Coding Dojo Handbook, Emily Bache
+* Software for Your Head: Core Protocols, McCarthy
