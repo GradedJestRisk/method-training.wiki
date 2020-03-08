@@ -27,12 +27,14 @@ Done:
 * Sociology of Algeria, Pierre Boudieu
 * Black Swan, Nicolas Taleb
 * Thinking, Fast and Slow, Daniel Khaneman
+* Thinking in Systems, Donella Meadows
 
 In progress:
-* Thinking in Systems, Donella Meadows
+
 
 To do:
 * Travail et subjectivité, Daniel Mercure / Marie-Pierre Bourdages-Sylvain
+* Métamorphoses du travail, quête du sens, André Gorz
 
 To buy:
 * Prendre soin, Bernard Stiegler
@@ -167,3 +169,4 @@ List:
 * Software for Your Head: Core Protocols, McCarthy
 * Organizational Learning, Chris Argyris
 * Quality Software Management, Gerald Weiberg (4 volumes)
+* The Leprechauns of Software Engineering, Laurent Bossavit
