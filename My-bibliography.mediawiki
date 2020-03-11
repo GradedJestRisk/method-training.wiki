@@ -84,6 +84,7 @@ Done:
 * The Software Craftmanship, Sandro Marcuso
 * Growing Object-Oriented Software, Guided by Tests, Freeman / Pryce
 * Clean architecture, Robert Martin
+* Clean Agile, Robert Martin
 
 In progress:
 * Agile software development, Robert Martin
