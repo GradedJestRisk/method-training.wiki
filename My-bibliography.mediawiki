@@ -148,6 +148,7 @@ In progress:
 * Effective Java, Joshua Bloch
 
 To do:
+* Structure and Interpretation of Comuputer Programs, Abelson & Sussman
 
 
 = Fundamentals =
