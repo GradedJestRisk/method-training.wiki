@@ -91,6 +91,7 @@ In progress:
 * Dealing effectively with legacy code, Michael Feathers
 * Refactoring, Martin Fowler
 * xUnit test patterns, Gerard Meszaros
+* Implementation Patterns, Kent Beck
 
 = Manufacturing =
 
