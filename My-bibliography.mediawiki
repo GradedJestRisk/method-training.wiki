@@ -93,6 +93,9 @@ In progress:
 * xUnit test patterns, Gerard Meszaros
 * Implementation Patterns, Kent Beck
 
+To do:
+* The Coding Dojo Handbook, Emily Bache
+
 = Manufacturing =
 
 Done:
@@ -167,7 +170,6 @@ To do:
 = Staging area =
 List:
 * Lessons Learned in Software Testing, Kaner & Bach
-* The Coding Dojo Handbook, Emily Bache
 * Software for Your Head: Core Protocols, McCarthy
 * Organizational Learning, Chris Argyris
 * Quality Software Management, Gerald Weiberg (4 volumes)
