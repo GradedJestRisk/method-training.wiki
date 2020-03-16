@@ -49,6 +49,7 @@ In progress:
 To do:
 * Reproduction, Pierre Bourdieu
 * Distinction, Pierre Bourdieu
+* Theory in practice, Chris Argyris
 
 To buy:
 
@@ -168,9 +169,10 @@ To do:
 * Dijkstra, A discipline of programming
 
 = Staging area =
+
 List:
 * Lessons Learned in Software Testing, Kaner & Bach
 * Software for Your Head: Core Protocols, McCarthy
-* Organizational Learning, Chris Argyris
 * Quality Software Management, Gerald Weiberg (4 volumes)
 * The Leprechauns of Software Engineering, Laurent Bossavit
+* The Principles of Product Development Flow, Donald Reinertsen
