@@ -1,0 +1,10 @@
+List:
+* [https://basecamp.com/guides/how-we-communicate Basecamp rules of thumb]
+
+Remote
+* [https://www.youtube.com/watch?v=WjROSsdOtIY Lise remote feedback]
+* [https://about.gitlab.com/company/culture/all-remote/guide/ GitHub manifesto]
+* [https://files.thoughtworks.com/pdfs/Books/Remote_Work_Playbook.pdf ThoughtWork playbook]
+
+Pair-programming:
+* [https://martinfowler.com/articles/on-pair-programming.html Fowler]
