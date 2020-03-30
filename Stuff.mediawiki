@@ -53,3 +53,8 @@ List:
 List:
 *[https://visible-quality.blogspot.com/ @mareetp]
 *[https://twitter.com/michaelbolton/status/1225225036333830144 Bolton on code coverage]
+
+= Continuous training  =
+List:
+* [https://medium.com/javascript-scene/the-essential-guide-to-building-balanced-development-teams-b051a62acc80 Need senior]
+* [https://blog.octo.com/sortir-de-la-consanguinite-logicielle/ consanguinity]
