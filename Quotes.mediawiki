@@ -1,3 +1,7 @@
 "You can write FORTRAN code in any language, but you shouldn't" 
 
 KentBeck - Implementation Patterns
+
+The importance of tempering your frustration that your code doesn't work, with the confidence that it can work and will work.
+ 
+@avibryant
