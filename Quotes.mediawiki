@@ -2,6 +2,10 @@
 
 KentBeck - Implementation Patterns
 
+"One of the goal of objects was to manage storage. Each object acts as its own little computer with its own memory,  isolated from the other little computers. Current languages, including Java, blur the boundaries between objects by offering public fields" 
+
+KentBeck - Implementation Patterns
+
 The importance of tempering your frustration that your code doesn't work, with the confidence that it can work and will work.
  
 @avibryant
