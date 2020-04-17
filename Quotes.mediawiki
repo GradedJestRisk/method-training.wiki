@@ -1,11 +1,16 @@
-"You can write FORTRAN code in any language, but you shouldn't" 
+"You can write FORTRAN code in any language, but you shouldn't"  KentBeck - Implementation Patterns
 
-KentBeck - Implementation Patterns
+"One of the goal of objects was to manage storage. Each object acts as its own little computer with its own memory,  isolated from the other little computers. Current languages, including Java, blur the boundaries between objects by offering public fields"  KentBeck - Implementation Patterns
 
-"One of the goal of objects was to manage storage. Each object acts as its own little computer with its own memory,  isolated from the other little computers. Current languages, including Java, blur the boundaries between objects by offering public fields" 
+The importance of tempering your frustration that your code doesn't work, with the confidence that it can work and will work. @avibryant
 
-KentBeck - Implementation Patterns
 
-The importance of tempering your frustration that your code doesn't work, with the confidence that it can work and will work.
- 
-@avibryant
+"We can command COBOL ' sole use and teaching as long as we accept to run technical sclerosis ' risk" 
+La gestion informatique (1972)
+
+"Things are the way the are because they got that way"
+Boulder's Backward Basis, in Weinberg's Secrets of Consulting (1985)
+
+"If you don't understand the system that results in 40 year old COBOL software still in production use, then you almost certainly won't know how to make effective changes in that system." @lhochstein
+
+"However, good things happen when I think of others while I program. I get cleaner code that is easier to read, more cost-effective, my thinking is clearer, I give myself a fresh perspective, my stress level drops, and I meet some of my social needs." KentBeck - Implementation Patterns
