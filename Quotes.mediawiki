@@ -1,0 +1,2 @@
+"You can write FORTRAN code in any language, but you shouldn't" 
+KentBeck - Implementation Patterns
