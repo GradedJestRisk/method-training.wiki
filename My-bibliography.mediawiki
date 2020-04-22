@@ -177,3 +177,4 @@ List:
 * The Leprechauns of Software Engineering, Laurent Bossavit
 * The Principles of Product Development Flow, Donald Reinertsen
 * Enfances de classe, de l'inégalité parmi les enfants, Bernard Lahire & al
+* The Systems Bible, John Gall
