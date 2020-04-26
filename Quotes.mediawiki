@@ -65,3 +65,5 @@ A job is something you do. A profession is part of who you are.  Sandro Mancuso
 "Everything has been said before; but since nobody listens, we must always start again." — André Gide
 
 "Another basis of TDD: It's easier to keep a system working than to fix it after you break it" @jwgrenning
+
+“We don’t learn from experience. We learn from reflecting on experience” John Dewey
