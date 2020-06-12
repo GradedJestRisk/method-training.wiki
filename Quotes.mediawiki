@@ -67,3 +67,5 @@ A job is something you do. A profession is part of who you are.  Sandro Mancuso
 "Another basis of TDD: It's easier to keep a system working than to fix it after you break it" @jwgrenning
 
 “We don’t learn from experience. We learn from reflecting on experience” John Dewey
+
+"Every computer program is a model, hatched in the mind, of a real or mental process. These processes, arising from human experience and thought, are huge in number, intricate in detail, and at any time only partially understood." SICP
