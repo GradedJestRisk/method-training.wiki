@@ -69,3 +69,6 @@ A job is something you do. A profession is part of who you are.  Sandro Mancuso
 “We don’t learn from experience. We learn from reflecting on experience” John Dewey
 
 "Every computer program is a model, hatched in the mind, of a real or mental process. These processes, arising from human experience and thought, are huge in number, intricate in detail, and at any time only partially understood." SICP
+
+"When you try to institute #change, the first thing you hit is #chaos. You are worse off. This is part of the reason why response to change is so emotional. Unfortunately, this passage through Chaos is absolutely necessary and it can't be shortcut."
+Lister-DeMarco, #Peopleware
