@@ -72,3 +72,5 @@ A job is something you do. A profession is part of who you are.  Sandro Mancuso
 
 "When you try to institute #change, the first thing you hit is #chaos. You are worse off. This is part of the reason why response to change is so emotional. Unfortunately, this passage through Chaos is absolutely necessary and it can't be shortcut."
 Lister-DeMarco, #Peopleware
+
+"There are two ways of constructing a software design: One way is to make it so simple that there are obviously no deficiencies, and the other way is to make it so complicated that there are no obvious deficiencies. The first method is far more difficult. " Tony Hoare (Turing Award Lecture, 1981)
