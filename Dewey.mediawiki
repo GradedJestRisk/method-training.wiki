@@ -1,0 +1,16 @@
+= The public and its problem =
+
+Links to: General System Theory, Kuhn
+
+<blockquote>
+If one wishes to realize the distance which may lie between "facts" and the meaning of facts, let one go to the field of social discussion. Many persons seem to suppose that facts carry their meaning along with themselves on their face. Accumulate enough of them and their interpretation stare out at you. The development of physical science is thought to confirm the idea. But the power of physical facts to coerce belief does not reside in the bare phenomena. It proceeds from method, from the technique of research and calculation. No one is ever forced by just the collection of facts to accept a particular theory of then meaning, so long as one retains intact some other doctrine by which he marshal them. Only when the facts are allowed free play for the suggestion of new points of view is any significant conversion of conviction as to meaning possible. Take away from physical science its laboratory apparatus and its mathematical technique, and the human imagination might run wild in its theories of interpretation even if we suppose the brute facts to remain the same. 
+</blockquote>
+
+<blockquote>
+One way out of the impasse is to consign the whole matter of meaning and interpretation to political philosophy as distinguished from political science. Then it can be pointed out that futile speculation is a companion of all philosophy. The moral is to drop all doctrines of this kind overboard, and stick to facts verifiably ascertained. The remedy urged is simple and attractive. But it is not possible to employ it. Political facts are not outside human desire and judgment. Change men, estimate of the value of existing political agencies and forms, and the latter change more or less. The different theories which mark political philosophy are not grow up externally to the facts which they aims to interpret; they are amplifications of selected factors among those facts. Modifiable and altering human habits sustain and generate political phenomena. These habits are not wholly informed by reasoned purpose and deliberate choice—far from it-but they are more or less amenable to them. 
+</blockquote>
+
+<blockquote>
+The prestige of the mathematical and physical sciences is great, and properly so. But the difference between facts which are what they are independent of human desire and endeavor and facts which are to some extent what they are because of human interest and purpose, and which alter with alteration in the latter, cannot be got rid of by any methodology. The more sincerely we appeal to facts, the greater is the importance of the distinction bteween facts which condition human activity and facts which are conditioned by human activity. In the degree which we ignore this difference, social science becomes pseudo-science. 
+</blockquote>
+
