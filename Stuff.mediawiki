@@ -48,6 +48,7 @@ List:
 == Languages ==
 
 === Java ===
+[http://www.cs.virginia.edu/~evans/cs655/readings/steele.pdf Growing from simple system (1-syllabe word)]
 
 == Test ==
 List:
