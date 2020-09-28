@@ -74,3 +74,6 @@ A job is something you do. A profession is part of who you are.  Sandro Mancuso
 Lister-DeMarco, #Peopleware
 
 "There are two ways of constructing a software design: One way is to make it so simple that there are obviously no deficiencies, and the other way is to make it so complicated that there are no obvious deficiencies. The first method is far more difficult. " Tony Hoare (Turing Award Lecture, 1981)
+
+éTesting is socially difficult because of people’s natural desire to avoid trouble. This prompts them to avoid thinking about trouble, which means that they don’t look for it. But if you don’t try to find the trouble that’s in your product, that trouble will eventually find you."
+Michael Bolton https://twitter.com/michaelbolton/status/1310241693648728065
