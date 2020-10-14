@@ -33,12 +33,12 @@ Please use the framework `purifDOMElement` function instead.
 
 === label ===
 
-Will involve action (ie involve blocking decorator)
+Will involve action (ie involve ''blocking'' decorator)
 * issue: user-facing problems - add suggestion
 * chore:  simple tasks that must be done because of common process (leave a link to it)
 * nitpick: small but necessary changes
 
-Make it better (use non-blocking or if-minor decorator):
+Make it better (use ''non-blocking'' or ''if-minor'' decorator):
 * praise: no false praise, try at one per review
 * suggestion: specific requests to improve, to be taken seriously
 * question: a potential concern but not quite sure if it's relevant or not
