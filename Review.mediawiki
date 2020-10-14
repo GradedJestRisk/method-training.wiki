@@ -25,8 +25,9 @@ Eg
 <pre>
 issue (security, blocking): use framework to purify DOM
 
-I'm concerned that we are again implementing our own DOM purifying function, given the security drawbacks we experienced in PR#XX
-Please use the framework `purifDOMElement` function instead
+I'm concerned that we are again implementing our own DOM purifying function.
+We already experienced serious security drawbacks in PR#XX.
+Please use the framework `purifDOMElement` function instead.
  
 </pre>
 
