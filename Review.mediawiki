@@ -6,6 +6,7 @@
 
 == cheatsheet ==
 
+=== Format ===
 <pre>
 <label> [decorations]: <subject>
 
@@ -20,3 +21,24 @@
     discussion -  Anything else (context, reasoning) to help communicate the “why” and “next steps” for resolving the comment.
  
 </pre>
+
+=== label ===
+
+Will involve action :
+* issue: user-facing problems - add suggestion
+* chore:  simple tasks that must be done before the subject can be “officially” accepted because of common process (leave a link to it)
+* nitpick: small but necessary changes
+
+Make it better:
+* praise: no false praise, try at one per review
+* suggestion: specific requests to improve, to be taken seriously
+* question: a potential concern but not quite sure if it's relevant or not
+* thought: an idea that popped up, non-blocking by nature, can lead to more focused initiatives and mentoring
+
+=== decorations ===
+
+List:
+* non-blocking: should not prevent the subject under review from being accepted
+* blocking: should prevent the subject under review from being accepted
+* if-minor: gives some freedom to the author that they should resolve the comment only if the changes ends up being minor or trivial.
+
