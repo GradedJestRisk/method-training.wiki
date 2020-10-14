@@ -8,19 +8,29 @@
 
 === Format ===
 <pre>
-<label> [decorations]: <subject>
-
+<label> (<decorations>): <subject>
 [discussion]
+</pre>
 
-    label - A single label 
-    subject - Main message 
+The following are mandatory:
+* label - A single label 
+* subject - Main message 
 
-    (optional) 
+The following are optional:
+* decorations - Extra decorating labels for the comment, surrounded by parentheses and comma-separated
+* discussion -  Anything else (context, reasoning) to help communicate the “why” and “next steps” for resolving the comment.
 
-    decorations - Extra decorating labels for the comment, surrounded by parentheses and comma-separated.
-    discussion -  Anything else (context, reasoning) to help communicate the “why” and “next steps” for resolving the comment.
+Eg
+
+<pre>
+issue (security, blocking): use framework to purify DOM
+
+I'm concerned that we are again implementing our own DOM purifying function, given the security drawbacks we experienced in PR#XX
+Please use the framework `purifDOMElement` function instead
  
 </pre>
+
+
 
 === label ===
 
