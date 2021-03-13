@@ -75,5 +75,11 @@ Lister-DeMarco, #Peopleware
 
 "There are two ways of constructing a software design: One way is to make it so simple that there are obviously no deficiencies, and the other way is to make it so complicated that there are no obvious deficiencies. The first method is far more difficult. " Tony Hoare (Turing Award Lecture, 1981)
 
-éTesting is socially difficult because of people’s natural desire to avoid trouble. This prompts them to avoid thinking about trouble, which means that they don’t look for it. But if you don’t try to find the trouble that’s in your product, that trouble will eventually find you."
+"Testing is socially difficult because of people’s natural desire to avoid trouble. This prompts them to avoid thinking about trouble, which means that they don’t look for it. But if you don’t try to find the trouble that’s in your product, that trouble will eventually find you."
 Michael Bolton https://twitter.com/michaelbolton/status/1310241693648728065
+
+"The column is a good example of a technique I hear for Dave Thomas that he calls "lie management".
+You present an over-simplified but essentially correct view of the world, then you fix it. 
+The engineer in me recoils at this - I will go ridiculous lengths to understand things completely, and everyone must be like me, right ? Right ? Thinking like a teacher and not an engineer, though, it is more important that you make sure readers have some concrete understanding that they can grow from rather than, risk them ignoring you as you try to explain every detail" 
+Kent Beck, Better Smalltalk, SIGS library, 1999
+
