@@ -7,10 +7,10 @@ List:
 == Codebase ==
 
 List:
-- C3: Enterprise application, Smalltalk, production 
-- [https://github.com/kgrzybek/modular-monolith-with-ddd Modular monolith]: Enterprise application, C#
-- [https://sourceforge.net/projects/fit/ Fit]: Tooling, Java
-- [https://github.com/id-Software idSoftware]: Gaming (Quake, Doom), C
+* [https://twitter.com/chethendrickson/status/1310235140145242112 C3]: Enterprise application, Smalltalk, production 
+* [https://github.com/kgrzybek/modular-monolith-with-ddd Modular monolith]: Enterprise application, C#
+* [https://sourceforge.net/projects/fit/ Fit]: Tooling, Java
+* [https://github.com/id-Software idSoftware]: Gaming (Quake, Doom), C
 
 
 == XP ==
