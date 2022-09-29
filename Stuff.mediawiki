@@ -80,3 +80,8 @@ List:
 = Pedagogy, Learning =
 List:
 [https://medium.com/@jessitron/symmathecist-n-c728957ce71f A symmathesy by Jessica Kerr]
+
+= Management =
+
+List:
+* [https://noidea.dog/glue Being glue]
