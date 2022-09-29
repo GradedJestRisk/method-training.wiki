@@ -75,6 +75,7 @@ List:
 List:
 * [https://cutle.fish/blog/the-patient-change-agent patient change agent (John Cutler)]
 * [http://dhemery.com/articles/resistance_as_a_resource/ resistance is a resource]
+* [https://sergiocaredda.eu/organisation/tools/models-the-lippitt-knoster-model-for-managing-complex-change/ Lippitt change model]
 
 = Pedagogy, Learning =
 List:
