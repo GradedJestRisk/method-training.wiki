@@ -1,12 +1,14 @@
 = Misc =
+
 Done:
 * Addiction générale, Isabelle Sorrente
 * Weapon of math destruction, Cathy O'Neil
 * Structure of scientific revolutions, Thomas Kuhn
 * Bullshit jobs, David Graeber
+* The Secrets of Consulting, Gerald Weinberg
 
 In progress:
-* The Secrets of Consulting, Gerald Weinberg
+*
 
 To do:
 * The special theory of relativity, David Bohm
@@ -14,6 +16,14 @@ To do:
 To buy:
 * Constantine on Peopleware, Larry Constantine
 * An Introduction to General Systems Thinking, G. Weinberg / V. Satir
+
+= Knowledge theory =
+
+Done:
+* The Logic of Scientific Discovery, Karl Popper
+* Logicomix, Apostolos Doxiadis and Christos Papadimitriou
+* The Structure of Scientific Revolutions, Thomas Kuhn
+* Wittgenstein's Poker, David Edmonds and John Eidinow
 
 = Social sciences =
 
@@ -28,6 +38,7 @@ Done:
 * Black Swan, Nicolas Taleb
 * Thinking, Fast and Slow, Daniel Khaneman
 * Thinking in Systems, Donella Meadows
+* The Open Society and Its Enemies, Karl Popper
 
 In progress:
 * Métamorphoses du travail, quête du sens, André Gorz
@@ -42,31 +53,37 @@ To buy:
 
 Done:
 * Les héritiers, Pierre Bourdieu
+* Theory in practice, Chris Argyris
+* Pedagogy of the Oppressed, Paolo Freire
 
 In progress:
-* Pedagogy of the Oppressed, Paolo Freire
 
 To do:
 * Reproduction, Pierre Bourdieu
 * Distinction, Pierre Bourdieu
-* Theory in practice, Chris Argyris
+
 
 To buy:
+* 
 
 = Design =
+
 Done:
 * The timeless way of building, Christopher Alexander
 * Head First design patterns, Elisabeth Freeman
 * DDD (Blue book), Eric Evans
-* Pattern of enterprise application architecture, Martin Fowler 
+* Pattern of enterprise application architecture, Martin Fowler
+* The Systems Bible, John Gall
+* Billy Koen, Discussion of the method
 
 To do:
 * Notes on the synthesis of form, Christopher Alexander
 * The design of everyday things, Dan Norman
 * A pattern language, Christopher Alexander
+* Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design, L. Constantine / Yourdon (1979)
 
 To buy:
-* Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design, L. Constantine / Yourdon (1979)
+
 * Classics in software engineering, Edward Yourdon (1978)
 * The Art of Software Testing, Glenford Myers (1979)
 * Reliable software through composite design, Glenford Myers (1975)
@@ -86,32 +103,35 @@ Done:
 * Growing Object-Oriented Software, Guided by Tests, Freeman / Pryce
 * Clean architecture, Robert Martin
 * Clean Agile, Robert Martin
+* Implementation Patterns, Kent Beck
 
 In progress:
 * Agile software development, Robert Martin
 * Dealing effectively with legacy code, Michael Feathers
 * Refactoring, Martin Fowler
 * xUnit test patterns, Gerard Meszaros
-* Implementation Patterns, Kent Beck
+
 
 To do:
 * The Coding Dojo Handbook, Emily Bache
 
 = Database =
 
-In progress:
-- Effective Oracle by Design, Tom Kyte
-- Oracle PL/SQL Programming, Feuerstein Steven
-- PostgreSQL internals, Egor Rogov
-- PostgreSQL - architecture et notions avancées, Guillaume Lelarge
-
-To do:
-- 
 
 Done:
-- Troubleshooting Oracle Performance (TOp), Christian Antognini
-- SQL performance explained, Markus Winand
-- SQL antipatterns, Bill Karwin
+* Troubleshooting Oracle Performance (TOp), Christian Antognini
+* SQL performance explained, Markus Winand
+* SQL antipatterns, Bill Karwin
+
+In progress:
+* Effective Oracle by Design, Tom Kyte
+* Oracle PL/SQL Programming, Feuerstein Steven
+* PostgreSQL internals, Egor Rogov
+* PostgreSQL - architecture et notions avancées, Guillaume Lelarge
+
+To do:
+* 
+
 
 = Manufacturing =
 
@@ -125,13 +145,16 @@ Done:
 * Lean Software Development: An Agile Toolkit, Mary & Tom Poppendieck 
 * Rolling rocks downhill, Clarke Ching
 * Accelerate, Forsgreen / Humble
-
-In progress:
 * Out of the crisis, Edward Deming
-
-To do:
 * Today and tomorrow, Henry Ford
 * Toyota Kata, Mike Rother
+
+
+In progress:
+*
+
+To do:
+
 * The new economics, Edward Deming
 
 = Management =
@@ -152,6 +175,7 @@ In progress :
 To do:
 
 = Language = 
+
 Done:
 * Learning Perl, Randal Schwartz
 * Object Oriented Software Construction, Bertrand Meyer 
@@ -176,13 +200,16 @@ To do:
 Done:
 * Code, Charles Petzold
 * The cathedral & the bazaar, Eric Raymond
+* Operating Systems: Design and Implementation, Andrew Tanenbaum
+* The Elements of Computing Systems: Building a Modern Computer from First Principles, Noam Nissan
+* Lion's commentary on Unix, John Lions
 
 In progress:
-* Lion's commentary on Unix, John Lions
-* The elements of computing systems, Nisan / Shocker
+* The Linux Programming Interface, Michael Kerrisk
 
 To do:
 * Dijkstra, A discipline of programming
+
 
 = Staging area =
 
@@ -193,5 +220,4 @@ List:
 * The Leprechauns of Software Engineering, Laurent Bossavit
 * The Principles of Product Development Flow, Donald Reinertsen
 * Enfances de classe, de l'inégalité parmi les enfants, Bernard Lahire & al
-* The Systems Bible, John Gall
-* Billy Koen, Discussion of the method
+
