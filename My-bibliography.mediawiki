@@ -184,16 +184,16 @@ Done:
 * Spring in Action, Craig Walls
 * How JavaScript works, Douglas Crockford
 * Hapi.js in action, Matt Harrison
+* Head First Java, Elisabeth Freeman
 
 In progress:
-* Head First Java, Elisabeth Freeman
-* Fullstack Vue.js, Hassan Djirdeh 
-* The C programming language
+* Introduction to computation, John Guttag
 * Effective Java, Joshua Bloch
+* Learning JavaScript Design Patterns, Addy Osmani
 
 To do:
 * Structure and Interpretation of Comuputer Programs, Abelson & Sussman
-
+* The C programming language
 
 = Fundamentals =
 
