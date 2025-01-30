@@ -97,6 +97,22 @@ In progress:
 To do:
 * The Coding Dojo Handbook, Emily Bache
 
+= Database =
+
+In progress:
+- Effective Oracle by Design, Tom Kyte
+- Oracle PL/SQL Programming, Feuerstein Steven
+- PostgreSQL internals, Egor Rogov
+- PostgreSQL - architecture et notions avancées, Guillaume Lelarge
+
+To do:
+- 
+
+Done:
+- Troubleshooting Oracle Performance (TOp), Christian Antognini
+- SQL performance explained, Markus Winand
+- SQL antipatterns, Bill Karwin
+
 = Manufacturing =
 
 Done:
