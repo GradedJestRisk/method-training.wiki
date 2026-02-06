@@ -200,6 +200,7 @@ To do:
 * Structure and Interpretation of Comuputer Programs, Abelson & Sussman
 * The C programming language
 * Fluent React, Tejas Kumar
+* The Go Programming Language, Kernighan, Addison-Wesley (2015)
 
 
 = Fundamentals =
