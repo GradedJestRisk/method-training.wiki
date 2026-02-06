@@ -12,10 +12,11 @@ In progress:
 
 To do:
 * The special theory of relativity, David Bohm
+* Quality Software Management, Gerald Weiberg (4 volumes)
 
 To buy:
 * Constantine on Peopleware, Larry Constantine
-* An Introduction to General Systems Thinking, G. Weinberg / V. Satir
+
 
 = Knowledge theory =
 
@@ -24,6 +25,10 @@ Done:
 * Logicomix, Apostolos Doxiadis and Christos Papadimitriou
 * The Structure of Scientific Revolutions, Thomas Kuhn
 * Wittgenstein's Poker, David Edmonds and John Eidinow
+
+To do:
+- Against Method, Paul Feyerabend
+- Gödel's Proof, Nägel and Newman, Routlegde
 
 = Social sciences =
 
@@ -81,6 +86,7 @@ To do:
 * The design of everyday things, Dan Norman
 * A pattern language, Christopher Alexander
 * Structured Design: Fundamentals of a Discipline of Computer Program and Systems Design, L. Constantine / Yourdon (1979)
+* The Practice of Programming, Pike and  Kerningham, Addison-Wesley - 1999
 
 To buy:
 
@@ -89,7 +95,7 @@ To buy:
 * Reliable software through composite design, Glenford Myers (1975)
 * Calm Technology, Amber Case
 * Elements of Programming Style, Kerningham
-* The Practice of Programming, Pike and  Kerningham
+
 
 = Craftmanship =
 
@@ -117,17 +123,16 @@ To do:
 
 = Database =
 
-
 Done:
-* Troubleshooting Oracle Performance (TOp), Christian Antognini
+* Troubleshooting Oracle Performance (TOP), Christian Antognini
 * SQL performance explained, Markus Winand
 * SQL antipatterns, Bill Karwin
+* Postgresql internals, Egor Rogov
+* Postgresql, architecture et notions avancées, Guillaume Lelarge
 
 In progress:
 * Effective Oracle by Design, Tom Kyte
 * Oracle PL/SQL Programming, Feuerstein Steven
-* PostgreSQL internals, Egor Rogov
-* PostgreSQL - architecture et notions avancées, Guillaume Lelarge
 
 To do:
 * 
@@ -194,6 +199,8 @@ In progress:
 To do:
 * Structure and Interpretation of Comuputer Programs, Abelson & Sussman
 * The C programming language
+* Fluent React, Tejas Kumar
+
 
 = Fundamentals =
 
@@ -202,21 +209,20 @@ Done:
 * The cathedral & the bazaar, Eric Raymond
 * Operating Systems: Design and Implementation, Andrew Tanenbaum
 * The Elements of Computing Systems: Building a Modern Computer from First Principles, Noam Nissan
-* Lion's commentary on Unix, John Lions
 
 In progress:
 * The Linux Programming Interface, Michael Kerrisk
 
 To do:
 * Dijkstra, A discipline of programming
-
+* Lion's commentary on Unix, John Lions
 
 = Staging area =
 
-List:
+To buy :
 * Lessons Learned in Software Testing, Kaner & Bach
 * Software for Your Head: Core Protocols, McCarthy
-* Quality Software Management, Gerald Weiberg (4 volumes)
+
 * The Leprechauns of Software Engineering, Laurent Bossavit
 * The Principles of Product Development Flow, Donald Reinertsen
 * Enfances de classe, de l'inégalité parmi les enfants, Bernard Lahire & al
